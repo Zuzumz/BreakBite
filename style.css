@@ -24,3 +24,31 @@ button:hover, .map-link:hover { background: #c94e25; }
 .message { color: #b53b2b; min-height: 1.2em; }
 .note, footer { color: #736960; font-size: 13px; line-height: 1.7; }
 footer { text-align: center; margin-top: 20px; }
+
+
+/* 食事履歴・栄養バランス */
+.save-button { display: block; width: 100%; margin-top: 12px; background: #367e65; }
+.save-button:hover { background: #25604b; }
+.save-button:disabled { opacity: .65; cursor: default; }
+.history-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid #f0e1d7; }
+.delete-button { background: #b53b2b; padding: 8px 12px; flex-shrink: 0; }
+.nutrition-row { display: flex; align-items: center; gap: 12px; margin: 10px 0; }
+.nutrition-row span { min-width: 100px; }
+.nutrition-row progress { flex: 1; min-width: 0; accent-color: #367e65; }
+#nutritionAdvice { color: #25604b; line-height: 1.7; }
+
+.food-image {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 12px;
+    margin: 0 auto 10px;
+}
+
+.image-note {
+    font-size: 11px;
+    color: gray;
+    text-align: center;
+    margin-bottom: 10px;
+}
